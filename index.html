@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Javan Couture</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Jost:wght@200;300;400&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="style.css"/>
+<body>
+
+<div class="announce">Free delivery on all orders over $150 &nbsp;·&nbsp; New Collection: Reverie</div>
+
+<nav>
+  <div class="nav-left">
+    <a href="#">Collections</a>
+    <a href="#">Ready-to-Wear</a>
+    <a href="#">Accessories</a>
+  </div>
+  <a class="nav-logo" href="#">Javan Couture</a>
+  <div class="nav-right">
+    <a href="#" class="nav-icon">Search</a>
+    <a href="#" class="nav-icon">Account</a>
+    <a href="#" class="nav-icon" id="cart-btn">Bag <span class="cart-badge" id="cart-count">0</span></a>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-left">
+    <p class="hero-eyebrow">Spring / Summer Collection 2025</p>
+    <h1 class="hero-title">Dressed in<br/><em>Quiet</em><br/>Luxury</h1>
+    <p class="hero-sub">Refined silhouettes crafted for the woman who moves through the world with effortless grace. Each piece: a study in restraint.</p>
+    <div style="display:flex; gap:16px; flex-wrap:wrap;">
+      <a href="#products" class="btn-primary">Shop the Collection</a>
+      <a href="#" class="btn-ghost">View Lookbook</a>
+    </div>
+  </div>
+  <div class="hero-right">
+    <div class="hero-slide active"><img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?w=900&auto=format&fit=crop&q=80" alt="Hero 1"/><div class="hero-slide-overlay"></div></div>
+    <div class="hero-slide"><img src="https://images.unsplash.com/photo-1469334031218-e382a71b716b?w=900&auto=format&fit=crop&q=80" alt="Hero 2"/><div class="hero-slide-overlay"></div></div>
+    <div class="hero-slide"><img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?w=900&auto=format&fit=crop&q=80" alt="Hero 3"/><div class="hero-slide-overlay"></div></div>
+    <div class="hero-dots">
+      <button class="hero-dot active" onclick="goSlide(0)"></button>
+      <button class="hero-dot" onclick="goSlide(1)"></button>
+      <button class="hero-dot" onclick="goSlide(2)"></button>
+    </div>
+    <span class="hero-caption">Reverie — SS 2025</span>
+  </div>
+</section>
+
+<!-- MARQUEE -->
+<div class="marquee-wrap">
+  <div class="marquee-inner">
+    <span>Handcrafted in Lagos</span><span class="dot">✦</span><span>Premium Fabrics</span><span class="dot">✦</span><span>Bespoke Tailoring</span><span class="dot">✦</span><span>Complimentary Alterations</span><span class="dot">✦</span><span>Exclusive Designs</span><span class="dot">✦</span><span>Made to Order</span><span class="dot">✦</span><span>Handcrafted in Lagos</span><span class="dot">✦</span><span>Premium Fabrics</span><span class="dot">✦</span><span>Bespoke Tailoring</span><span class="dot">✦</span><span>Complimentary Alterations</span><span class="dot">✦</span><span>Exclusive Designs</span><span class="dot">✦</span><span>Made to Order</span><span class="dot">✦</span>
+  </div>
+</div>
+
+<!-- STATS BAR -->
+<div class="stats-bar reveal">
+  <div class="stat-item"><div class="stat-number">8+</div><div class="stat-label">Years of Craft</div></div>
+  <div class="stat-item"><div class="stat-number">3K+</div><div class="stat-label">Happy Clients</div></div>
+  <div class="stat-item"><div class="stat-number">100%</div><div class="stat-label">Handmade Pieces</div></div>
+  <div class="stat-item"><div class="stat-number">42</div><div class="stat-label">Countries Shipped</div></div>
+</div>
+
+<!-- PRODUCTS ROW 1 -->
+<section id="products">
+  <div class="section-header reveal">
+    <p class="section-eyebrow">Featured Pieces</p>
+    <h2 class="section-title">The <em>Reverie</em> Edit</h2>
+  </div>
+  <div class="products">
+    <div class="product-card reveal" onclick="addToCart('Adesuwa Draped Dress')">
+      <div class="product-img">
+        <img class="main-img" src="https://images.unsplash.com/photo-1594938298603-c8148c4dae35?w=600&auto=format&fit=crop&q=80" alt="Adesuwa Draped Dress"/>
+        <img class="alt-img"  src="https://images.unsplash.com/photo-1496747611176-843222e1e57c?w=600&auto=format&fit=crop&q=80" alt="Adesuwa alt"/>
+        <span class="product-tag">New</span>
+        <button class="product-wishlist" onclick="event.stopPropagation()">♡</button>
+      </div>
+      <p class="product-name">Adesuwa Draped Dress</p>
+      <p class="product-material">Italian Crepe · Ivory / Nude</p>
+      <p class="product-price">$185.00</p>
+    </div>
+    <div class="product-card reveal" onclick="addToCart('Kamara Wide-Leg Trousers')" style="transition-delay:0.1s">
+      <div class="product-img">
+        <img class="main-img" src="https://images.unsplash.com/photo-1509631179647-0177331693ae?w=600&auto=format&fit=crop&q=80" alt="Kamara Trousers"/>
+        <img class="alt-img"  src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?w=600&auto=format&fit=crop&q=80" alt="Kamara alt"/>
+        <button class="product-wishlist" onclick="event.stopPropagation()">♡</button>
+      </div>
+      <p class="product-name">Kamara Wide-Leg Trousers</p>
+      <p class="product-material">Linen Blend · Warm Sand</p>
+      <p class="product-price"><s>$112.00</s> $89.00</p>
+    </div>
+    <div class="product-card reveal" onclick="addToCart('Zuri Structured Blazer')" style="transition-delay:0.2s">
+      <div class="product-img">
+        <img class="main-img" src="https://images.unsplash.com/photo-1487222477894-8943e31ef7b2?w=600&auto=format&fit=crop&q=80" alt="Zuri Blazer"/>
+        <img class="alt-img"  src="https://images.unsplash.com/photo-1581044777550-4cfa60707c03?w=600&auto=format&fit=crop&q=80" alt="Zuri alt"/>
+        <span class="product-tag">Bestseller</span>
+        <button class="product-wishlist" onclick="event.stopPropagation()">♡</button>
+      </div>
+      <p class="product-name">Zuri Structured Blazer</p>
+      <p class="product-material">Virgin Wool · Stone Grey</p>
+      <p class="product-price">$210.00</p>
+    </div>
+    <div class="product-card reveal" onclick="addToCart('Efua Silk Slip Skirt')" style="transition-delay:0.3s">
+      <div class="product-img">
+        <img class="main-img" src="https://images.unsplash.com/photo-1518622358385-8ea7d0794bf6?w=600&auto=format&fit=crop&q=80" alt="Efua Skirt"/>
+        <img class="alt-img"  src="https://images.unsplash.com/photo-1525507119028-ed4c629a60a3?w=600&auto=format&fit=crop&q=80" alt="Efua alt"/>
+        <button class="product-wishlist" onclick="event.stopPropagation()">♡</button>
+      </div>
+      <p class="product-name">Efua Silk Slip Skirt</p>
+      <p class="product-material">100% Silk · Blush Rose</p>
+      <p class="product-price">$127.00</p>
+    </div>
+  </div>
+
+  <!-- PRODUCTS ROW 2 -->
+  <div class="section-header reveal" style="padding-top:20px;">
+    <p class="section-eyebrow">New Arrivals</p>
+    <h2 class="section-title">Just <em>In</em></h2>
+  </div>
+  <div class="products">
+    <div class="product-card reveal" onclick="addToCart('Nadia Wrap Coat')">
+      <div class="product-img" style="background:var(--grey-lt)">
+        <img class="main-img" src="https://images.unsplash.com/photo-1539109136881-3be0616acf4b?w=600&auto=format&fit=crop&q=80" alt="Nadia Wrap Coat"/>
+        <img class="alt-img"  src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?w=600&auto=format&fit=crop&q=80" alt="Nadia alt"/>
+        <span class="product-tag">New</span>
+        <button class="product-wishlist" onclick="event.stopPropagation()">♡</button>
+      </div>
+      <p class="product-name">Nadia Wrap Coat</p>
+      <p class="product-material">Cashmere Blend · Camel</p>
+      <p class="product-price">$340.00</p>
+    </div>
+    <div class="product-card reveal" onclick="addToCart('Sira Linen Co-Ord Set')" style="transition-delay:0.1s">
+      <div class="product-img" style="background:var(--blush)">
+        <img class="main-img" src="https://images.unsplash.com/photo-1469334031218-e382a71b716b?w=600&auto=format&fit=crop&q=80" alt="Sira Co-Ord"/>
+        <img class="alt-img"  src="https://images.unsplash.com/photo-1483985988355-763728e1935b?w=600&auto=format&fit=crop&q=80" alt="Sira alt"/>
+        <button class="product-wishlist" onclick="event.stopPropagation()">♡</button>
+      </div>
+      <p class="product-name">Sira Linen Co-Ord Set</p>
+      <p class="product-material">Belgian Linen · Dusty Rose</p>
+      <p class="product-price">$248.00</p>
+    </div>
+    <div class="product-card reveal" onclick="addToCart('Imara Pleated Midi Dress')" style="transition-delay:0.2s">
+      <div class="product-img" style="background:var(--pink)">
+        <img class="main-img" src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=600&auto=format&fit=crop&q=80" alt="Imara Dress"/>
+        <img class="alt-img"  src="https://images.unsplash.com/photo-1594938298603-c8148c4dae35?w=600&auto=format&fit=crop&q=80" alt="Imara alt"/>
+        <span class="product-tag">Limited</span>
+        <button class="product-wishlist" onclick="event.stopPropagation()">♡</button>
+      </div>
+      <p class="product-name">Imara Pleated Midi Dress</p>
+      <p class="product-material">Silk Chiffon · Champagne</p>
+      <p class="product-price">$195.00</p>
+    </div>
+    <div class="product-card reveal" onclick="addToCart('Ola Tailored Shorts')" style="transition-delay:0.3s">
+      <div class="product-img" style="background:var(--nude)">
+        <img class="main-img" src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?w=600&auto=format&fit=crop&q=80" alt="Ola Shorts"/>
+        <img class="alt-img"  src="https://images.unsplash.com/photo-1509631179647-0177331693ae?w=600&auto=format&fit=crop&q=80" alt="Ola alt"/>
+        <button class="product-wishlist" onclick="event.stopPropagation()">♡</button>
+      </div>
+      <p class="product-name">Ola Tailored Shorts</p>
+      <p class="product-material">Cotton Twill · Natural White</p>
+      <p class="product-price">$98.00</p>
+    </div>
+  </div>
+</section>
+
+<!-- EDITORIAL 1 -->
+<section class="editorial reveal">
+  <div class="editorial-img">
+    <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=900&auto=format&fit=crop&q=80" alt="Javan Couture atelier"/>
+  </div>
+  <div class="editorial-body">
+    <p class="section-eyebrow">The Ateliers</p>
+    <h2>Sewn with<br/><em>Intention</em></h2>
+    <p>Every Javan Couture piece begins as a conversation. From the first sketch to the final stitch, our artisans in Lagos pour decades of craft into garments that wear time beautifully.</p>
+    <a href="#" class="btn-light">Our Story</a>
+  </div>
+</section>
+
+<!-- CATEGORIES -->
+<div class="section-header reveal">
+  <p class="section-eyebrow">Shop by Category</p>
+  <h2 class="section-title">Find Your <em>Signature</em></h2>
+</div>
+<div class="categories">
+  <div class="cat-card reveal" onclick="openLightbox('https://images.unsplash.com/photo-1539109136881-3be0616acf4b?w=900&auto=format&fit=crop&q=80','Dresses — 24 Pieces')">
+    <img src="https://images.unsplash.com/photo-1539109136881-3be0616acf4b?w=700&auto=format&fit=crop&q=80" alt="Dresses"/>
+    <div class="cat-label"><h3>Dresses</h3><span>24 pieces</span></div>
+  </div>
+  <div class="cat-card reveal" style="transition-delay:0.12s" onclick="openLightbox('https://images.unsplash.com/photo-1509631179647-0177331693ae?w=900&auto=format&fit=crop&q=80','Separates — 18 Pieces')">
+    <img src="https://images.unsplash.com/photo-1509631179647-0177331693ae?w=700&auto=format&fit=crop&q=80" alt="Separates"/>
+    <div class="cat-label"><h3>Separates</h3><span>18 pieces</span></div>
+  </div>
+  <div class="cat-card reveal" style="transition-delay:0.24s" onclick="openLightbox('https://images.unsplash.com/photo-1487222477894-8943e31ef7b2?w=900&auto=format&fit=crop&q=80','Outerwear — 12 Pieces')">
+    <img src="https://images.unsplash.com/photo-1487222477894-8943e31ef7b2?w=700&auto=format&fit=crop&q=80" alt="Outerwear"/>
+    <div class="cat-label"><h3>Outerwear</h3><span>12 pieces</span></div>
+  </div>
+</div>
+
+<!-- HOW IT WORKS -->
+<section class="process">
+  <div class="section-header reveal" style="padding: 0 0 0 0;">
+    <p class="section-eyebrow">The Process</p>
+    <h2 class="section-title">Crafted for <em>You</em></h2>
+  </div>
+  <div class="process-steps">
+    <div class="process-step reveal">
+      <div class="step-number">01</div>
+      <p class="step-title">Discovery</p>
+      <p class="step-desc">We begin with a conversation — your style, your life, your vision. Every piece starts with understanding the woman who will wear it.</p>
+    </div>
+    <div class="process-step reveal" style="transition-delay:0.1s">
+      <div class="step-number">02</div>
+      <p class="step-title">Design</p>
+      <p class="step-desc">Our designers sketch bespoke silhouettes tailored to your measurements and preferences, selecting fabrics sourced from Italy, France, and West Africa.</p>
+    </div>
+    <div class="process-step reveal" style="transition-delay:0.2s">
+      <div class="step-number">03</div>
+      <p class="step-title">Craft</p>
+      <p class="step-desc">Skilled artisans in our Lagos atelier bring the design to life — hand-cutting, hand-stitching, hand-finishing every seam and hem.</p>
+    </div>
+    <div class="process-step reveal" style="transition-delay:0.3s">
+      <div class="step-number">04</div>
+      <p class="step-title">Delivery</p>
+      <p class="step-desc">Your garment arrives in signature Javan Couture packaging, with complimentary alterations included for the first three months.</p>
+    </div>
+  </div>
+</section>
+
+<!-- EDITORIAL REVERSED -->
+<section class="editorial-rev editorial reveal">
+  <div class="editorial-img">
+    <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?w=900&auto=format&fit=crop&q=80" alt="Javan Couture fashion"/>
+  </div>
+  <div class="editorial-body">
+    <p class="section-eyebrow">Bespoke Orders</p>
+    <h2>Made Only<br/><em>for You</em></h2>
+    <p>Commission a one-of-a-kind piece crafted entirely to your measurements, your choice of fabric, and your vision. Our bespoke service is available year-round with a six-week lead time.</p>
+    <a href="#" class="btn-light">Request a Consultation</a>
+  </div>
+</section>
+
+<!-- LOOKBOOK GALLERY -->
+<div class="section-header reveal">
+  <p class="section-eyebrow">SS 2025 Lookbook</p>
+  <h2 class="section-title">The <em>Reverie</em> Campaign</h2>
+</div>
+<div class="lookbook-grid reveal">
+  <div class="look-item tall" onclick="openLightbox('https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?w=900&auto=format&fit=crop&q=80','Look 01 — Adesuwa')">
+    <img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?w=700&auto=format&fit=crop&q=80&h=900" alt="Look 01"/>
+    <div class="look-overlay"><span>Look 01</span></div>
+  </div>
+  <div class="look-item" onclick="openLightbox('https://images.unsplash.com/photo-1469334031218-e382a71b716b?w=900&auto=format&fit=crop&q=80','Look 02 — Kamara')">
+    <img src="https://images.unsplash.com/photo-1469334031218-e382a71b716b?w=500&auto=format&fit=crop&q=80&h=420" alt="Look 02"/>
+    <div class="look-overlay"><span>Look 02</span></div>
+  </div>
+  <div class="look-item" onclick="openLightbox('https://images.unsplash.com/photo-1483985988355-763728e1935b?w=900&auto=format&fit=crop&q=80','Look 03 — Zuri')">
+    <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?w=500&auto=format&fit=crop&q=80&h=420" alt="Look 03"/>
+    <div class="look-overlay"><span>Look 03</span></div>
+  </div>
+  <div class="look-item wide" onclick="openLightbox('https://images.unsplash.com/photo-1529139574466-a303027c1d8b?w=1200&auto=format&fit=crop&q=80','Look 04 — Efua')">
+    <img src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?w=900&auto=format&fit=crop&q=80&h=440" alt="Look 04"/>
+    <div class="look-overlay"><span>Look 04</span></div>
+  </div>
+</div>
+
+<!-- SIZE GUIDE -->
+<section class="size-guide">
+  <div class="size-guide-inner">
+    <div class="section-header reveal" style="padding: 0; text-align:left;">
+      <p class="section-eyebrow">Fit &amp; Sizing</p>
+      <h2 class="section-title">Find Your <em>Perfect Fit</em></h2>
+    </div>
+    <p style="font-size:13px; color:var(--grey-dk); line-height:1.9; margin-top:20px; max-width:560px;">All Javan Couture ready-to-wear is cut to a slim contemporary fit. If you are between sizes, we recommend sizing up. All pieces include a complimentary hem adjustment.</p>
+    <table class="size-table reveal">
+      <thead>
+        <tr>
+          <th>Size</th>
+          <th>UK</th>
+          <th>EU</th>
+          <th>US</th>
+          <th>Bust (in)</th>
+          <th>Waist (in)</th>
+          <th>Hip (in)</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td>XS</td><td>6</td><td>34</td><td>2</td><td>31–32</td><td>24–25</td><td>33–34</td></tr>
+        <tr><td>S</td><td>8</td><td>36</td><td>4</td><td>33–34</td><td>26–27</td><td>35–36</td></tr>
+        <tr><td>M</td><td>10</td><td>38</td><td>6</td><td>35–36</td><td>28–29</td><td>37–38</td></tr>
+        <tr><td>L</td><td>12</td><td>40</td><td>8</td><td>37–38.5</td><td>30–31.5</td><td>39–40.5</td></tr>
+        <tr><td>XL</td><td>14</td><td>42</td><td>10</td><td>39.5–41</td><td>32.5–34</td><td>41.5–43</td></tr>
+        <tr><td>XXL</td><td>16</td><td>44</td><td>12</td><td>42–44</td><td>35–37</td><td>44–46</td></tr>
+      </tbody>
+    </table>
+    <p class="size-note reveal">All measurements are in inches. For bespoke orders, we take your exact measurements at consultation. Need help? Email <span style="color:var(--brown)">fit@javancouture.com</span></p>
+  </div>
+</section>
+
+<!-- PRESS -->
+<section class="press">
+  <p class="section-eyebrow">As Seen In</p>
+  <div class="press-logos reveal">
+    <span class="press-logo">Vogue Africa</span>
+    <span class="press-logo">Elle</span>
+    <span class="press-logo">Harper's Bazaar</span>
+    <span class="press-logo">Guardian Style</span>
+    <span class="press-logo">Thisday Style</span>
+    <span class="press-logo">Arise Magazine</span>
+  </div>
+  <div class="press-quote reveal">
+    <blockquote>"Javan Couture represents the finest in contemporary African luxury — garments that speak fluently between Lagos and London."</blockquote>
+    <cite>— Vogue Africa, March 2025</cite>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="testimonials">
+  <p class="section-eyebrow">Client Stories</p>
+  <div class="testimonial-grid">
+    <div class="testimonial reveal">
+      <div class="stars">★★★★★</div>
+      <blockquote>"The craftsmanship is incomparable. I wore the Adesuwa dress to my gala and received compliments all evening."</blockquote>
+      <cite>— Amara O., Abuja</cite>
+    </div>
+    <div class="testimonial reveal" style="transition-delay:0.15s">
+      <div class="stars">★★★★★</div>
+      <blockquote>"Javan Couture understands the modern African woman. Elegant, confident, and entirely herself."</blockquote>
+      <cite>— Funmi B., Lagos</cite>
+    </div>
+    <div class="testimonial reveal" style="transition-delay:0.3s">
+      <div class="stars">★★★★★</div>
+      <blockquote>"The silk skirt feels like it was made for my body. I've never worn anything quite so effortlessly beautiful."</blockquote>
+      <cite>— Nkechi A., Port Harcourt</cite>
+    </div>
+  </div>
+</section>
+
+<!-- INSTAGRAM -->
+<section class="instagram">
+  <div class="section-header reveal" style="padding-top:0">
+    <p class="section-eyebrow">@javancouture</p>
+    <h2 class="section-title">Follow Our <em>World</em></h2>
+  </div>
+  <div class="instagram-grid reveal">
+    <div class="insta-item" onclick="openLightbox('https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?w=800&auto=format&fit=crop&q=80','@javancouture')"><img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?w=400&auto=format&fit=crop&q=80&h=400" alt=""/><div class="insta-overlay"><span>♡</span></div></div>
+    <div class="insta-item" onclick="openLightbox('https://images.unsplash.com/photo-1469334031218-e382a71b716b?w=800&auto=format&fit=crop&q=80','@javancouture')"><img src="https://images.unsplash.com/photo-1469334031218-e382a71b716b?w=400&auto=format&fit=crop&q=80&h=400" alt=""/><div class="insta-overlay"><span>♡</span></div></div>
+    <div class="insta-item" onclick="openLightbox('https://images.unsplash.com/photo-1483985988355-763728e1935b?w=800&auto=format&fit=crop&q=80','@javancouture')"><img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?w=400&auto=format&fit=crop&q=80&h=400" alt=""/><div class="insta-overlay"><span>♡</span></div></div>
+    <div class="insta-item" onclick="openLightbox('https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800&auto=format&fit=crop&q=80','@javancouture')"><img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=400&auto=format&fit=crop&q=80&h=400" alt=""/><div class="insta-overlay"><span>♡</span></div></div>
+    <div class="insta-item" onclick="openLightbox('https://images.unsplash.com/photo-1529139574466-a303027c1d8b?w=800&auto=format&fit=crop&q=80','@javancouture')"><img src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?w=400&auto=format&fit=crop&q=80&h=400" alt=""/><div class="insta-overlay"><span>♡</span></div></div>
+    <div class="insta-item" onclick="openLightbox('https://images.unsplash.com/photo-1539109136881-3be0616acf4b?w=800&auto=format&fit=crop&q=80','@javancouture')"><img src="https://images.unsplash.com/photo-1539109136881-3be0616acf4b?w=400&auto=format&fit=crop&q=80&h=400" alt=""/><div class="insta-overlay"><span>♡</span></div></div>
+  </div>
+  <div class="instagram-cta reveal">
+    <p>Join our community of 84,000+ followers</p>
+    <a href="#" class="btn-ghost">Follow on Instagram</a>
+  </div>
+</section>
+
+<!-- NEWSLETTER -->
+<section class="newsletter">
+  <p class="section-eyebrow">The Inner Circle</p>
+  <h2>First to <em>Know</em></h2>
+  <p>Join our private list for early access to new collections, exclusive events, and styling notes from the Javan atelier.</p>
+  <div class="newsletter-form">
+    <input type="email" placeholder="Your email address" />
+    <button type="button">Subscribe</button>
+  </div>
+  <p class="newsletter-note">We respect your privacy. Unsubscribe at any time.</p>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <h2>Javan Couture</h2>
+      <p>Refined luxury womenswear crafted with intention in Lagos, Nigeria. Each garment is a testament to the artistry and heritage of contemporary African fashion.</p>
+    </div>
+    <div class="footer-col">
+      <h4>Shop</h4>
+      <ul>
+        <li><a href="#">New Arrivals</a></li>
+        <li><a href="#">Dresses</a></li>
+        <li><a href="#">Separates</a></li>
+        <li><a href="#">Outerwear</a></li>
+        <li><a href="#">Accessories</a></li>
+        <li><a href="#">Sale</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Atelier</h4>
+      <ul>
+        <li><a href="#">Our Story</a></li>
+        <li><a href="#">Craftsmanship</a></li>
+        <li><a href="#">Sustainability</a></li>
+        <li><a href="#">Lookbook</a></li>
+        <li><a href="#">Press</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Help</h4>
+      <ul>
+        <li><a href="#">Sizing Guide</a></li>
+        <li><a href="#">Shipping & Returns</a></li>
+        <li><a href="#">Care Instructions</a></li>
+        <li><a href="#">Bespoke Orders</a></li>
+        <li><a href="#">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2025 Javan Couture. All rights reserved.</p>
+    <div class="footer-social">
+      <a href="#">Instagram</a>
+      <a href="#">Pinterest</a>
+      <a href="#">WhatsApp</a>
+    </div>
+  </div>
+</footer>
+
+<!-- CART -->
+<div class="cart-overlay" id="cart-overlay" onclick="closeCart()"></div>
+<div class="cart-drawer" id="cart-drawer">
+  <div class="cart-header">
+    <h3>Your Bag</h3>
+    <button class="cart-close" onclick="closeCart()">×</button>
+  </div>
+  <div class="cart-empty" id="cart-body">
+    <p>Your bag is empty</p>
+    <a href="#products" class="btn-ghost" onclick="closeCart()" style="font-size:11px; padding:12px 28px;">Shop Now</a>
+  </div>
+</div>
+
+<!-- LIGHTBOX -->
+<div class="lightbox" id="lightbox" onclick="closeLightbox()">
+  <div class="lightbox-inner" onclick="event.stopPropagation()">
+    <button class="lightbox-close" onclick="closeLightbox()">×</button>
+    <img id="lightbox-img" src="" alt=""/>
+    <div class="lightbox-caption" id="lightbox-caption"></div>
+  </div>
+</div>
+
+<div class="toast" id="toast"></div>
+<script src="script.js"></script>
+</body>
+</html>
